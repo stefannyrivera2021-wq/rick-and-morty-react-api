@@ -1,0 +1,171 @@
+.sky-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.sky-item {
+  position: absolute;
+  top: -60px;
+  font-size: 24px;
+  opacity: 0.85;
+  animation-name: moonStarFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.9));
+}
+
+@keyframes moonStarFall {
+  0% {
+    transform: translateY(-80px) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(110vh) rotate(360deg) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* Posiciones y tiempos diferentes para que no caigan iguales */
+
+.item-1 {
+  left: 4%;
+  animation-duration: 10s;
+  animation-delay: 0s;
+}
+
+.item-2 {
+  left: 10%;
+  animation-duration: 13s;
+  animation-delay: 2s;
+}
+
+.item-3 {
+  left: 17%;
+  animation-duration: 9s;
+  animation-delay: 1s;
+}
+
+.item-4 {
+  left: 23%;
+  animation-duration: 15s;
+  animation-delay: 4s;
+}
+
+.item-5 {
+  left: 30%;
+  animation-duration: 11s;
+  animation-delay: 3s;
+}
+
+.item-6 {
+  left: 36%;
+  animation-duration: 14s;
+  animation-delay: 0.5s;
+}
+
+.item-7 {
+  left: 42%;
+  animation-duration: 8s;
+  animation-delay: 2.5s;
+}
+
+.item-8 {
+  left: 49%;
+  animation-duration: 16s;
+  animation-delay: 5s;
+}
+
+.item-9 {
+  left: 55%;
+  animation-duration: 12s;
+  animation-delay: 1.5s;
+}
+
+.item-10 {
+  left: 61%;
+  animation-duration: 10s;
+  animation-delay: 3.5s;
+}
+
+.item-11 {
+  left: 67%;
+  animation-duration: 13s;
+  animation-delay: 2s;
+}
+
+.item-12 {
+  left: 72%;
+  animation-duration: 9s;
+  animation-delay: 0.8s;
+}
+
+.item-13 {
+  left: 78%;
+  animation-duration: 15s;
+  animation-delay: 4.5s;
+}
+
+.item-14 {
+  left: 83%;
+  animation-duration: 11s;
+  animation-delay: 1s;
+}
+
+.item-15 {
+  left: 88%;
+  animation-duration: 14s;
+  animation-delay: 2.8s;
+}
+
+.item-16 {
+  left: 93%;
+  animation-duration: 10s;
+  animation-delay: 3.2s;
+}
+
+.item-17 {
+  left: 97%;
+  animation-duration: 12s;
+  animation-delay: 0s;
+}
+
+.item-18 {
+  left: 6%;
+  animation-duration: 17s;
+  animation-delay: 6s;
+}
+
+.item-19 {
+  left: 34%;
+  animation-duration: 12s;
+  animation-delay: 5s;
+}
+
+.item-20 {
+  left: 58%;
+  animation-duration: 16s;
+  animation-delay: 7s;
+}
+
+.item-21 {
+  left: 74%;
+  animation-duration: 13s;
+  animation-delay: 6s;
+}
+
+.item-22 {
+  left: 91%;
+  animation-duration: 18s;
+  animation-delay: 8s;
+}

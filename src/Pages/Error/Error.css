@@ -1,0 +1,97 @@
+.error-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+}
+
+.error-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 500px;
+  animation: fadeInUp 0.6s ease;
+}
+
+/* Portal animation */
+.error-portal {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.error-portal-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid rgba(0, 255, 136, 0.3);
+  animation: portalSpin 6s linear infinite;
+}
+
+.ring-2 {
+  inset: 15px;
+  border-color: rgba(0, 212, 255, 0.25);
+  border-top-color: var(--accent-cyan);
+  animation-duration: 4s;
+  animation-direction: reverse;
+}
+
+.ring-3 {
+  inset: 30px;
+  border-color: rgba(139, 92, 246, 0.2);
+  border-right-color: var(--accent-purple);
+  animation-duration: 3s;
+}
+
+.error-code {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent-green), var(--accent-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+  position: relative;
+  z-index: 1;
+}
+
+.error-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.error-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 420px;
+}
+
+.error-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.error-quote {
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 0.85rem;
+  margin-top: 1rem;
+  opacity: 0.7;
+}
+
+@keyframes portalSpin {
+  to { transform: rotate(360deg); }
+}
